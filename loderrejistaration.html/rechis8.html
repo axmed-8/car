@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Successful</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Reset - removes default margins and padding for consistent styling across browsers */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        /* Body styling - sets the soft green gradient background and base font */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e6f4ea 0%, #c8e6c9 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #333;
+        }
+        
+        /* Success card container - white card with rounded corners and shadow */
+        .success-card {
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 500px;
+            padding: 40px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        /* Add a subtle hover effect for the card */
+        .success-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Success icon circle - green circle with white check mark */
+        .success-icon {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 30px;
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+        
+        /* Check mark inside the circle */
+        .check-mark {
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+        }
+        
+        /* Main title styling */
+        .title {
+            color: #2E7D32;
+            font-size: 32px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        /* Success message in Somali */
+        .message {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            color: #444;
+        }
+        
+        /* Small note text styling */
+        .note {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.5;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            border-left: 4px solid #4CAF50;
+        }
+        
+        /* Home button styling */
+        .home-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            color: white;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+        }
+        
+        /* Button hover effect */
+        .home-button:hover {
+            background: linear-gradient(135deg, #43A047 0%, #1B5E20 100%);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+        }
+        
+        /* Button active effect */
+        .home-button:active {
+            transform: translateY(0);
+        }
+        
+        /* Responsive design for smaller screens */
+        @media (max-width: 600px) {
+            .success-card {
+                padding: 30px 25px;
+                border-radius: 15px;
+            }
+            
+            .success-icon {
+                width: 80px;
+                height: 80px;
+                margin-bottom: 25px;
+            }
+            
+            .check-mark {
+                font-size: 36px;
+            }
+            
+            .title {
+                font-size: 28px;
+            }
+            
+            .message {
+                font-size: 16px;
+            }
+            
+            .home-button {
+                padding: 14px 30px;
+                font-size: 16px;
+            }
+        }
+        
+        /* Responsive design for very small screens */
+        @media (max-width: 400px) {
+            .success-card {
+                padding: 25px 20px;
+            }
+            
+            .title {
+                font-size: 24px;
+            }
+            
+            .message {
+                font-size: 15px;
+            }
+            
+            .note {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Main container for the success card -->
+    <div class="success-card">
+        <!-- Success icon with check mark -->
+        <div class="success-icon">
+            <div class="check-mark">✓</div>
+        </div>
+        
+        <!-- Main title -->
+        <h1 class="title">Rental Successful</h1>
+        
+        <!-- Success message in Somali -->
+        <p class="message">
+            Waad ku guuleysatay kireentaada. Waxaan kuugu adeegi doonnaa qaab degdeg ah, Insha Allah.
+        </p>
+        
+        <!-- Small note text -->
+        <p class="note">
+            Fadlan sug fariin ama wicitaan xaqiijin ah.
+        </p>
+        
+        <!-- Button to go back to home page -->
+        <a href="#" class="home-button">Back to Home</a>
+    </div>
+</body>
+</html>

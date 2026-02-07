@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Rent Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <link rel="stylesheet" href="register.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            min-height: 100vh;
+            background: linear-gradient(135deg, #003049, #001f2e);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .register-container{
+            background: #ffffff;
+            width: 100%;
+            max-width: 420px;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .register-container h2{
+            text-align: center;
+            color: #003049;
+            margin-bottom: 5px;
+        }
+
+        .register-container p{
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .form-group{
+            margin-bottom: 18px;
+        }
+
+        .form-group label{
+            display: block;
+            margin-bottom: 6px;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .form-group input{
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .form-group input:focus{
+            border-color: #003049;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background: #003049;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background: #001f2e;
+        }
+
+        .login-link{
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .login-link a{
+            color: #003049;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* ============ RESPONSIVE MEDIA QUERIES ============ */
+        
+        /* Tablet devices (768px to 1024px) */
+        @media screen and (max-width: 1024px) {
+            .register-container {
+                margin: 20px;
+                max-width: 400px;
+            }
+        }
+        
+        /* Small tablets and large phones (576px to 768px) */
+        @media screen and (max-width: 768px) {
+            .register-container {
+                margin: 15px;
+                max-width: 380px;
+                padding: 30px;
+            }
+        }
+        
+        /* Mobile phones (up to 576px) */
+        @media screen and (max-width: 576px) {
+            body {
+                align-items: flex-start;
+                padding: 20px;
+            }
+            
+            .register-container {
+                width: 100%;
+                max-width: 100%;
+                padding: 25px;
+                margin: 0;
+            }
+        }
+        
+        /* Very small mobile phones (up to 400px) */
+        @media screen and (max-width: 400px) {
+            .register-container {
+                padding: 20px;
+                border-radius: 12px;
+            }
+        }
+        
+        /* Landscape mode on mobile devices */
+        @media screen and (max-height: 500px) and (orientation: landscape) {
+            body {
+                padding: 10px;
+                align-items: flex-start;
+            }
+            
+            .register-container {
+                margin: 10px 0;
+            }
+        }
+        
+        /* Large desktop screens */
+        @media screen and (min-width: 1400px) {
+            .register-container {
+                max-width: 450px;
+                padding: 40px;
+            }
+        }
+             a{
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="register-container">
+    <h2>Create Your Account</h2>
+    <p>Register to rent your car easily</p>
+
+    <form>
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" placeholder="Create password">
+        </div>
+
+        <div class="form-group">
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password">
+        </div>
+
+        <button type="submit"><a href="../../b_jeep.html">Register</a></button>
+
+        <p class="login-link">
+            Already have an account?
+            <a href="logein.html">Login</a>
+        </p>
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Rent Login</title>
+    <link rel="stylesheet" href="login.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            min-height: 100vh;
+            background: linear-gradient(135deg, #003049, #001f2e);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-container{
+            background: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .login-container h2{
+            text-align: center;
+            color: #003049;
+            margin-bottom: 5px;
+        }
+
+        .login-container p{
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .form-group{
+            margin-bottom: 20px;
+        }
+
+        .form-group label{
+            display: block;
+            margin-bottom: 6px;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .form-group input{
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .form-group input:focus{
+            border-color: #003049;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background: #003049;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background: #001f2e;
+        }
+
+        .register-link{
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .register-link a{
+            color: #003049;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* RESPONSIVE MEDIA QUERIES - ADDED FOR RESPONSIVENESS */
+
+        /* Tablet devices (portrait and landscape, up to 1024px) */
+        @media screen and (max-width: 1024px) {
+            .login-container {
+                max-width: 380px;
+                padding: 30px;
+                margin: 20px;
+            }
+            
+            /* Slightly reduce padding on tablets for better space utilization */
+            .form-group input, button {
+                padding: 11px;
+            }
+        }
+
+        /* Large mobile phones and small tablets (portrait, up to 768px) */
+        @media screen and (max-width: 768px) {
+            .login-container {
+                max-width: 350px;
+                padding: 28px;
+                margin: 20px;
+                border-radius: 12px;
+            }
+            
+            /* Improve touch target size for mobile devices */
+            .form-group input, button {
+                padding: 14px;
+                font-size: 16px;
+            }
+            
+            /* Increase spacing slightly for better readability */
+            .form-group {
+                margin-bottom: 22px;
+            }
+        }
+
+        /* Mobile phones (portrait, up to 480px) */
+        @media screen and (max-width: 480px) {
+            body {
+                /* Allow container to use more width on small screens */
+                align-items: flex-start;
+                padding-top: 40px;
+            }
+            
+            .login-container {
+                max-width: 90%;
+                width: 90%;
+                padding: 25px 20px;
+                margin: 0 auto;
+                border-radius: 10px;
+                box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+            }
+            
+            /* Adjust font sizes for better readability on small screens */
+            .login-container h2 {
+                font-size: 1.5em;
+                margin-bottom: 8px;
+            }
+            
+            .login-container p {
+                font-size: 0.9em;
+                margin-bottom: 20px;
+            }
+            
+            /* Ensure form elements are easy to tap on touch screens */
+            .form-group input, button {
+                padding: 15px;
+                font-size: 16px;
+            }
+            
+            /* Make labels slightly more prominent on small screens */
+            .form-group label {
+                font-size: 15px;
+                margin-bottom: 8px;
+            }
+            
+            /* Increase spacing for better visual separation */
+            .form-group {
+                margin-bottom: 25px;
+            }
+        }
+
+        /* Very small mobile devices (portrait, up to 360px) */
+        @media screen and (max-width: 360px) {
+            .login-container {
+                max-width: 95%;
+                width: 95%;
+                padding: 22px 18px;
+            }
+            
+            .login-container h2 {
+                font-size: 1.4em;
+            }
+            
+            .form-group input, button {
+                padding: 14px;
+            }
+            
+            /* Prevent text from becoming too cramped */
+            .register-link {
+                font-size: 13px;
+                line-height: 1.4;
+            }
+        }
+
+        /* Desktop large screens (min-width: 1200px) - optional enhancement */
+        @media screen and (min-width: 1200px) {
+            .login-container {
+                /* Slightly larger on very large screens */
+                max-width: 420px;
+                padding: 40px;
+            }
+        }
+
+        /* Prevent zoom on mobile form inputs for better UX */
+        @media screen and (max-width: 768px) {
+            input, select, textarea {
+                font-size: 16px; /* Prevents iOS zoom on focus */
+            }
+        }
+
+        /* Ensure proper display on devices in landscape mode */
+        @media screen and (max-height: 600px) and (orientation: landscape) {
+            body {
+                align-items: flex-start;
+                padding: 20px 0;
+            }
+            
+            .login-container {
+                margin: 10px auto;
+                max-height: 90vh;
+                overflow-y: auto;
+            }
+        }
+    </style>
+    
+    <!-- Add viewport meta tag for proper mobile rendering -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Welcome Back</h2>
+    <p>Login to rent your car easily</p>
+
+    <form>
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password">
+        </div>
+
+        <button type="submit">Login</button>
+
+        <p class="register-link">
+            Don't have an account?
+            <a href="rechi.html">Register</a>
+        </p>
+    </form>
+</div>
+
+</body>
+</html>
